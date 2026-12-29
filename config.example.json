@@ -1,0 +1,50 @@
+{
+  "models": {
+    "internal": {
+      "backend": "cli",
+      "model": "deepseek-v4.1-quant-200k",
+      "command_template": [
+        "codeagent",
+        "--model",
+        "{model}"
+      ],
+      "input_mode": "stdin",
+      "output_mode": "text",
+      "json_content_field": "",
+      "isolated_cwd": true,
+      "shell": false,
+      "concurrency": 2,
+      "timeout_sec": 600,
+      "env": {}
+    },
+    "external": {
+      "backend": "cli",
+      "model": "deepseek-v4.1-full-1m",
+      "command_template": [
+        "codeagent",
+        "--model",
+        "{model}"
+      ],
+      "input_mode": "stdin",
+      "output_mode": "text",
+      "json_content_field": "",
+      "isolated_cwd": true,
+      "shell": false,
+      "concurrency": 2,
+      "timeout_sec": 600,
+      "env": {}
+    }
+  },
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "max_tokens": 32768
+  },
+  "n_samples": {
+    "aime_24_25": 4,
+    "gpqa_diamond_60": 2,
+    "livecodebench_60": 1,
+    "longbench_v2_40": 1
+  },
+  "code_timeout_sec": 5.0
+}

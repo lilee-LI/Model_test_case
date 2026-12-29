@@ -1,0 +1,5 @@
+# codeagent CLI 模式下仅需 Python 标准库即可运行 run_eval.py / export_blind.py / grade_predictions.py
+# 以下为可选/推荐依赖：
+scipy>=1.10.0       # 推荐：analyze_report.py 精确 McNemar 检验（缺失时自动回退纯标准库实现）
+requests>=2.28.0    # 仅重新下载数据集 scripts/build_datasets.py 时需要
+# openai>=1.0.0     # 仅切换到 backend="openai" 直连 API 时需要

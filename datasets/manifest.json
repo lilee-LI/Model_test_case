@@ -1,0 +1,113 @@
+{
+  "suite_name": "DeepSeek-V4.1 Quantization & Context Degradation Benchmark (Lite-220)",
+  "generated_at_utc": "2026-12-29T02:56:12.042169+00:00",
+  "seed": 42,
+  "datasets": {
+    "aime_24_25": {
+      "file": "aime_24_25.jsonl",
+      "count": 60,
+      "sources": {
+        "aime2024": "lchen001/AIME2024/AIME2024.csv (https://hf-mirror.com/datasets/lchen001/AIME2024/resolve/main/AIME2024.csv)",
+        "aime2025": "opencompass/AIME2025 (https://hf-mirror.com/datasets/opencompass/AIME2025/resolve/main/aime2025-I.jsonl, https://hf-mirror.com/datasets/opencompass/AIME2025/resolve/main/aime2025-II.jsonl)"
+      },
+      "distribution": {
+        "aime2024_I": 15,
+        "aime2024_II": 15,
+        "aime2025_I": 15,
+        "aime2025_II": 15
+      },
+      "size_bytes": 30598,
+      "sha256": "2848893a0de8d2c7bf2b2656e0b8e303e4e48daadd461bb4c6c3b3e7df20f082"
+    },
+    "gpqa_diamond_60": {
+      "file": "gpqa_diamond_60.jsonl",
+      "count": 60,
+      "source": "di-zhang-fdu/gpqa_diamond_multi_choice/GPQA_DIAMOND_MC.json (https://hf-mirror.com/datasets/di-zhang-fdu/gpqa_diamond_multi_choice/resolve/main/GPQA_DIAMOND_MC.json)",
+      "source_pool_size": 198,
+      "domain_distribution": {
+        "Biology": 5,
+        "Chemistry": 28,
+        "Physics": 27
+      },
+      "answer_distribution": {
+        "A": 12,
+        "B": 21,
+        "C": 13,
+        "D": 14
+      },
+      "size_bytes": 44684,
+      "sha256": "d0411ac2c044a51e32680b9a1564d9dba4c74555358e7c75191896fc0aed9294"
+    },
+    "livecodebench_60": {
+      "file": "livecodebench_60.jsonl",
+      "count": 60,
+      "source": "livecodebench/code_generation_lite (test6.jsonl via https://hf-mirror.com)",
+      "difficulty_distribution": {
+        "medium": 30,
+        "hard": 30
+      },
+      "platform_distribution": {
+        "atcoder": 38,
+        "leetcode": 22
+      },
+      "test_type_distribution": {
+        "stdin": 38,
+        "functional": 22
+      },
+      "contest_date_range": [
+        "2025-01-11T00:00:00",
+        "2025-04-06T00:00:00"
+      ],
+      "size_bytes": 13805028,
+      "sha256": "cb43809e9490e438432d2e9b7ee410284acffdb8233129537fa04ccb66dd9019"
+    },
+    "longbench_v2_40": {
+      "file": "longbench_v2_40.jsonl",
+      "count": 40,
+      "source": "THUDM/LongBench-v2/data.json (https://hf-mirror.com/datasets/THUDM/LongBench-v2/resolve/main/data.json)",
+      "available_bucket_counts": {
+        "<32k": 114,
+        "32k-128k": 171,
+        "128k-200k": 87,
+        ">200k": 131
+      },
+      "bucket_stats": {
+        "<32k": {
+          "count": 10,
+          "min_est_tokens": 13191,
+          "max_est_tokens": 29562
+        },
+        "32k-128k": {
+          "count": 10,
+          "min_est_tokens": 33210,
+          "max_est_tokens": 112647
+        },
+        "128k-200k": {
+          "count": 10,
+          "min_est_tokens": 132329,
+          "max_est_tokens": 171631
+        },
+        ">200k": {
+          "count": 10,
+          "min_est_tokens": 224965,
+          "max_est_tokens": 492936
+        }
+      },
+      "domain_distribution": {
+        "Multi-Document QA": 10,
+        "Single-Document QA": 3,
+        "Long Structured Data Understanding": 13,
+        "Code Repository Understanding": 14
+      },
+      "difficulty_distribution": {
+        "hard": 35,
+        "easy": 5
+      },
+      "size_bytes": 21559869,
+      "sha256": "50c2ad64fa00f3fd99ba1b9533582e21f8ab1a2febbefec0667e6922d4fffded"
+    }
+  },
+  "total_items": 220,
+  "total_size_bytes": 35440179,
+  "total_size_mb": 33.8
+}

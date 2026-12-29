@@ -1,0 +1,15 @@
+# Local runtime config (may contain internal endpoints or keys)
+config.json
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Generated evaluation results (keep results/README.md)
+results/*/
+results/*.md
+!results/README.md
+
+# OS metadata
+.DS_Store
+Thumbs.db
